@@ -71,4 +71,3 @@ summarize-skill/
 ## License
 
 MIT
-# repo-summarizer
