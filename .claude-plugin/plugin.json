@@ -1,0 +1,7 @@
+{
+  "name": "summarize",
+  "description": "Analyzes an entire codebase and generates a comprehensive Obsidian-ready architecture document and quick reference cheat sheet for new developers",
+  "author": {
+    "name": "local"
+  }
+}
